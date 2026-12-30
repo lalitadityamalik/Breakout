@@ -2,7 +2,7 @@
 
 Breakout is a small arcade game I built from scratch in C++ with raylib. Bounce the ball off your paddle to clear every brick before you run out of your three lives. Where the ball lands on the paddle decides where it goes next, so you can aim every shot. Levels are plain text files, so you can design your own without ever needing to touch the code.
 
-![Screenshot of the game](demos/demo1.png)
+![Gameplay](demos/demo.gif)
 
 ### How to Play?
 You need Git, CMake and a C++20 compiler.
@@ -36,6 +36,7 @@ The first build downloads raylib, so it can take a minute or two.
 |---|---|
 | Clear 1 Brick | 10 |
 
+![Screenshot of the game](demos/demo1.png)
 
 ### How the code is organised
 
@@ -46,7 +47,7 @@ The first build downloads raylib, so it can take a minute or two.
 | `grid.h/.cpp` | Loads level from [level1](assets/levels/level1.txt)|
 | `paddle.cpp`| Creates a controllable paddle object to clear out the grid of bricks|
 | `ball.cpp` | Creates a ball object that bounces off of the 3 edges of the screen and clears the bricks on collision|
-| `assets/levels/level1.txt` | a helper file that can edit the level by adding/removing bricks in the form of a 6x7 0/1 matrix |
+| `assets/levels/level1.txt` | The level layout: `1` is a brick and `0` is a gap, with 7 characters per line|
  
 ### How to create/edit levels
 
@@ -61,7 +62,6 @@ The first build downloads raylib, so it can take a minute or two.
 - Using an `enum class` to switch between playing, winning and game over
 - Loading each texture once in a constructor instead of on every frame
 
-![Gameplay](demos/demo.gif)
 
 ### Credits
 - Assets all drawn by me in [Krita](https://krita.org)
